@@ -1,3 +1,16 @@
+> **Unofficial fork of bufbuild/protocompile.**
+>
+> This fork is based on the commit pinned by buf v1.75.0 and makes one change:
+> it allows non-ASCII (Unicode) identifiers in `.proto` files. It is intended
+> only for the `metosank` Unicode Protobuf toolchain.
+>
+> This work is **AI-assisted**; review it before relying on it in production.
+> It is **not affiliated with or endorsed by Buf Technologies, Inc.**
+> Non-ASCII identifiers are a non-standard extension and are not compatible with
+> stock `protoc`, stock `buf`, or other language generators.
+>
+> See [FORK.md](./FORK.md) for details.
+
 ![The Buf logo](./.github/buf-logo.svg)
 
 # Protocompile

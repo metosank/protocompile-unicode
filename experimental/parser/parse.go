@@ -58,7 +58,7 @@ var lex = lexer.Lexer{
 
 	NumberCanStartWithDot: true,
 	OldStyleOctal:         true,
-	RequireASCIIIdent:     true,
+	RequireASCIIIdent:     false,
 	EscapeExtended:        true,
 	EscapeAsk:             true,
 	EscapeOctal:           true,
